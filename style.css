@@ -1,0 +1,80 @@
+.markaz {
+    background-color: aqua;
+    border: 1px solid black;
+    padding: 10px;
+    margin-right: 16px;
+    font-family: arial,sans-serif;
+    font-size: 16px;
+    text-align: center
+    display flex;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Section title & description */
+.section-subtitle {
+    color: #4a90e2;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.section-description {
+    font-size: 14px;
+    color: #555;
+    max-width: 500px;
+    margin: 0 auto 40px;
+}
+
+/* Experts container */
+.experts-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Expert card */
+.expert-card {
+    max-width: 250px;
+    text-align: center;
+}
+
+.expert-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.expert-text {
+    font-size: 14px;
+    color: #555;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.stars {
+    font-size: 16px;
+    color: gold;
+    margin: 8px 0;
+}
+
+.expert-name {
+    font-weight: bold;
+    margin: 5px 0 0;
+}
+
+.expert-role {
+    font-size: 14px;
+    color: gray;
+    margin-top: 0;
+}
